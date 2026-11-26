@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Basketball Bash</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><a class="brand" href="./">🏀 BASKETBALL <span>BASH</span></a><button id="pause" type="button">Pause</button></header>
+    <section class="scoreboard" aria-label="Scoreboard">
+      <div><span class="team-label" id="home-name">Cosmic Comets</span><strong id="home-score">0</strong></div>
+      <div class="clock"><span>3 ON 3 · YOU ATTACK RIGHT</span><strong id="clock">4:00</strong><span id="period">4 QUARTERS · 4 MIN EACH</span></div>
+      <div><span class="team-label" id="away-name">Thunder Dragons</span><strong id="away-score">0</strong></div>
+    </section>
+    <section class="arena" aria-label="Basketball game">
+      <canvas id="court" width="1100" height="620" aria-label="Overhead basketball court. Use arrow keys to move, hold and release Space to shoot, and Enter to pass."></canvas>
+      <div id="announcement" role="status" aria-live="polite">Welcome to the court!</div>
+      <div id="menu" class="overlay">
+        <div class="menu-card"><span class="eyebrow">BIG PLAYS. BIG IMAGINATION.</span><h1>Your court.<br>Your <em>dream team.</em></h1><p>Pick a team. Find your shot. Make some noise.</p>
+          <label for="team">YOUR TEAM</label><select id="team"></select>
+          <button id="start" class="primary" type="button">Let’s play!</button>
+          <p class="small">One player · Computer teammates · Four 4-minute quarters</p>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div><kbd>↑ ↓ ← →</kbd><span>Move your player</span></div>
+      <div><kbd>SPACE</kbd><span>Hold, then release to shoot</span></div>
+      <div><kbd>ENTER</kbd><span>Pass & switch player</span></div>
+      <div><kbd>P</kbd><span>Pause</span></div>
+    </footer>
+    <section class="shot-guide"><span>SHOT POWER</span><div class="power-track"><div class="sweet-spot"></div><div id="power"></div></div><span id="tip">Release in the green for your best shot. Get close to the hoop!</span></section>
+    <div class="touch-controls" aria-label="Touch controls"><div><button data-key="ArrowLeft" aria-label="Move left">←</button><button data-key="ArrowUp" aria-label="Move up">↑</button><button data-key="ArrowDown" aria-label="Move down">↓</button><button data-key="ArrowRight" aria-label="Move right">→</button></div><button data-key="Enter">Pass</button><button data-key="Space">Hold to shoot</button></div>
+  </main>
+</body>
+</html>
